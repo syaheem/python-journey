@@ -2,7 +2,7 @@
 
 Personal roadmap and progress log tracking my journey from zero programming experience to professional Data Engineering and ML/LLM Engineering.
 
-- **Target:** 72-Week Python & AI Mastery Roadmap
+- **Target:** Python & AI Mastery
 - **Methodology:** Hands-on coding, writing my own code from scratch, tracking everything via Git.
 
 ---
@@ -11,75 +11,47 @@ Personal roadmap and progress log tracking my journey from zero programming expe
 
 ```text
 ├── Week 1/                     # Foundations & Core Python Syntax
-│   ├── Hello World.py          # Lesson 1: First program, strings, input()
-│   ├── Calculator basic.py     # Lesson 1: Type casting (int), arithmetic
-│   ├── Function basic.py       # Lesson 1: Custom functions (def, return)
-│   ├── Average.py              # Lesson 1: Function parameters & math
-│   ├── Conversion usd to myr.py# Lesson 2: Constants, float formatting (:.2f)
-│   ├── Double.py               # Lesson 2: For-loops and range()
-│   ├── Age.py                  # Lesson 2: Conditionals (if/elif/else)
-│   ├── Lists.py                # Lesson 3: Slicing, indexing, sum(), min(), max()
-│   ├── Dicts.py                # Lesson 3: Dictionaries & list-of-dicts
-│   ├── Grade.py                # Lesson 3: Multi-subject grade analyzer & stats
-│   ├── Number.py               # Lesson 4: Sentinel while-loops ("done" exit)
-│   └── ValueError_FUnction.py  # Lesson 4: Reusable input validation functions
+│   ├── Hello World.py          # First program, strings, input()
+│   ├── Calculator basic.py     # Type casting (int), arithmetic
+│   ├── Function basic.py       # Custom functions (def, return)
+│   ├── Average.py              # Function parameters & math
+│   ├── Conversion usd to myr.py# Constants, float formatting (:.2f)
+│   ├── Double.py               # For-loops and range()
+│   ├── Age.py                  # Conditionals (if/elif/else)
+│   ├── Lists.py                # Slicing, indexing, sum(), min(), max()
+│   ├── Dicts.py                # Dictionaries & list-of-dicts
+│   ├── Grade.py                # Multi-subject grade analyzer & stats
+│   ├── Number.py               # Sentinel while-loops ("done" exit)
+│   └── ValueError_FUnction.py  # Reusable input validation functions
 │
-├── Mini Project/               # Week 1 Capstone Project
-│   └── CLI Expense Tracker.py  # Lesson 5: Multi-menu tracker with file I/O & group-by stats
+├── Mini Project/               # Capstone Projects
+│   └── CLI Expense Tracker.py  # Multi-menu tracker with file I/O & group-by stats
 │
 ├── Week 2/                     # Control Flow, Algorithmic Logic & Loops
-│   ├── Lesson 1 - camel_to_snake.py       # String parsing & case conversion
-│   └── Lesson 2 - number_guessing_game.py # While-loops, state tracking & random module
+│   ├── Camel to Snake.py       # String parsing & case conversion
+│   └── Number Guessing Game.py # While-loops, state tracking & random module
 │
 ├── expenses.txt                # Persistent data storage for Expense Tracker
+├── random.txt                  # Persistent numbers pool for Number Guessing Game
 ├── .gitignore                  # Git hygiene (ignoring __pycache__)
+├── ROADMAP.md                  # Comprehensive mastery curriculum
 └── README.md                   # Progress documentation & learning notes
 ```
 
 ---
 
-## 📅 Week 1 Progress Log
+## 📅 Completed Projects Log
 
-### Lesson 1: The Basics & Functions
-- **Concepts:** `print()`, `input()`, string concatenation vs f-strings, type casting (`int`), defining functions with `def` and returning values with `return`.
-- **Files:** `Hello World.py`, `Calculator basic.py`, `Function basic.py`, `Average.py`.
+### Week 1: Core Fundamentals & Functions
+- **The Basics & Functions:** `print()`, `input()`, f-strings, type casting (`int`), functions with `def`/`return`.
+- **Branching & Loops:** `if` / `elif` / `else`, assignment vs equality, `for` loops with `range()`, float format `:.2f`.
+- **Data Structures (Lists & Dictionaries):** Indexing, `.append()`, slicing, `sum()`, `max()`, `min()`, `len()`, dictionary lookups and nested collections (`Grade.py`).
+- **Defensive Coding & Error Handling:** `while True`, sentinel values, `try` / `except ValueError`.
+- **Capstone Project (CLI Expense Tracker):** Multi-level menu, file I/O (`"a"`, `"r"`), text parsing (`.strip()`, `.split()`), category aggregation (`dict[cat] += num`), analytics summary, Git integration.
 
-### Lesson 2: Branching & Loops
-- **Concepts:** Decisions with `if` / `elif` / `else`, assignment `=` vs equality `==`, `for` loops with `range()`, and formatted strings `:.2f`.
-- **Key Lesson:** The order of conditions in an `elif` ladder matters—more specific conditions must precede general ones.
-- **Files:** `Conversion usd to myr.py`, `Double.py`, `Age.py`.
-
-### Lesson 3: Data Structures (Lists & Dictionaries)
-- **Concepts:** Lists (indexing from 0, `.append()`, slicing `[1:4]`, `sum()`, `max()`, `min()`, `len()`), dictionaries (key-value pairs, adding keys dynamically on the fly), and nesting dictionaries inside lists (`[ {..}, {..} ]`).
-- **Mini-Project:** `Grade.py` (calculates averages, custom comments, best subject, and formatted table).
-- **Files:** `Lists.py`, `Dicts.py`, `Grade.py`.
-
-### Lesson 4: Defensive Coding & Error Handling
-- **Concepts:** Infinite loops (`while True`), sentinel exits (`"done"` / `"exit"`), exception handling with `try` / `except ValueError` to prevent crashes from bad user input, and modularizing input validation into reusable helper functions.
-- **Files:** `Number.py`, `ValueError_FUnction.py`.
-
-### Lesson 5: Capstone Mini-Project (CLI Expense Tracker)
-- **Concepts:**
-  - Multi-level interactive CLI menu navigation.
-  - Persistent File I/O: Writing with `with open(..., "a")` and reading with `with open(..., "r")`.
-  - Text parsing and unpacking using `.strip()` and `.split(",")`.
-  - Data Aggregation ("Group By"): Using a dictionary tally (`category_totals[category] += num`) to calculate category breakdowns.
-  - Overall analytics: `sum()`, `average`, `max()`, `min()`.
-  - Exception handling for `FileNotFoundError` and `ValueError`.
-  - Initialized Git and synced local repository with GitHub.
-- **Files:** `Mini Project/CLI Expense Tracker.py`, `expenses.txt`.
-
----
-
-## 📅 Week 2 Progress Log: Control Flow & Algorithmic Problem Solving
-
-### Lesson 1: String Parsing & `camelCase` to `snake_case` Converter
-- **Concepts:** String immutability, iterating through character streams (`for char in word:`), character case detection (`char.isupper()`), string transformation (`char.lower()`), and standard module entry points (`if __name__ == "__main__":`).
-- **Files:** `Week 2/Lesson 1 - camel_to_snake.py`.
-
-### Lesson 2: `while` Loops, State Tracking & Random Number Game
-- **Concepts:** Indefinite iteration with `while True`, loop termination with `break`, state tracking across iterations (attempts counter), standard library `random.randint()`.
-- **Files:** `Week 2/Lesson 2 - number_guessing_game.py`.
+### Week 2: Control Flow & Algorithmic Logic
+- **Camel to Snake (`Camel to Snake.py`):** Iterating string streams (`for char in text:`), checking uppercase (`char.isupper()`), string transformations (`char.lower()`), modular entry point (`if __name__ == "__main__":`).
+- **Number Guessing Game (`Number Guessing Game.py`):** Indefinite `while True:` loop, state tracking (attempts counter), `random.randint()`, reading and writing numbers with file-based line indexing.
 
 ---
 

@@ -1,4 +1,4 @@
-# Week 2 - Lesson 2: Number Guessing Game
+# Number Guessing Game
 #
 # Concepts:
 # 1. 'while' loop (loops until a specific condition is met)
@@ -31,6 +31,7 @@ def main():
         else:
             print("gg bois")
             break
+    print(f"You got it in {attempts} attempts")
 
             
         
